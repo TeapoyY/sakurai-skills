@@ -1,18 +1,18 @@
 ---
 name: sakurai-plan-playtest
-description: 由用户主动发起游戏试玩设计。把一个玩法、难度、操作、读图或 Demo 的争议变成能够判定下一步的测试。
+description: Plan a game playtest on request. Turn an open question about gameplay, difficulty, controls, visual readability, or a demo into a test that informs the next decision.
 ---
 
-# 规划游戏试玩
+# Plan a Game Playtest
 
-从待决定的问题倒推玩家信号。若要区分理解、能力和意愿，给玩家同一个游戏内目标，分别记录第一次行动、首次成功、失败后的下一步。
+Work backward from the decision to the player behaviors that would inform it. To distinguish understanding, ability, and willingness, give players the same in-game goal and record their first action, first success, and next step after failure.
 
-1. 列出主要解释，为每个解释写一条能区分它们的观察预测。提示漏读就单独调预告，理解后动作来不及就单独调执行窗口，失败后退出就检查等待和重跑成本。按要区分的原因选择对照。
-2. 固定场景、输入设备、起点和其他规则。要比较两版首玩、教学或首次发现时，分配同等熟练度、未接触过的玩家，每人只体验一版。可以重复体验的比较可交换版本顺序。若还要验收两版共用的功能，例如一键重试，另设测试步骤和通过条件。
-3. 选择目标玩家。记录熟练度和首次接触情况。考察首玩时，团队自测只用于排查流程。主持人给游戏内目标，记录第一次动作、停顿、求助和失败后下一次操作，结束后再追问当时以为会发生什么。
-4. 验证教学时测换情境后的无提示复用。验证失败复盘时测下次遇到同一事件的动作，记录相同错误是否减少。用完成率、用时或自愿重试等指标时，选择能改变产品决定的指标。
-5. 在开测前写清保留、调整、重做的条件。只需要少量观察时，将结果作为方向信号，保留不确定性。
+1. List the plausible explanations and predict a distinct observation for each. If players miss the warning, vary the cue alone. If they understand the move but cannot execute it in time, vary the execution window alone. If they quit after failing, check how long they wait and how much they have to replay. Pick comparisons that distinguish the explanations in question.
+2. Keep the scene, input device, starting point, and other rules fixed. To compare two versions of a first session, tutorial, or discovery, assign players with comparable skill and no prior exposure, with one version per player. For experiences players can repeat, vary the order in which they see the versions. If a shared feature such as one-button retry also needs acceptance testing, give it separate steps and pass criteria.
+3. Recruit players from the intended audience and record their skill level and prior exposure. When testing first-time play, internal sessions serve as dry runs. Have the facilitator give an in-game goal. Record the first action, pauses, requests for help, and the next action after failure. Ask players what they expected only after the session.
+4. For a tutorial, check whether players can apply what they learned in a different situation without a prompt. For a post-failure recap, observe what they do the next time they encounter the same event and whether they repeat the same mistake. Choose metrics such as completion rate, time, or voluntary retries based on whether the result could change the decision.
+5. Before testing, write down what would lead you to keep, adjust, or redesign the feature. Treat a small number of observations as preliminary evidence and record what remains uncertain.
 
-按假设调用一个 Agent 技能来定试玩任务。策略用 `$sakurai-core-loop`，路线和遭遇用 `$sakurai-level-design`，难度与教学用 `$sakurai-difficulty`，手感用 `$sakurai-game-feel`，画面和交互信息用 `$sakurai-player-clarity`，宣传承诺与 Demo 用 `$sakurai-market-positioning`。
+Use the specialist skill that matches the playtest hypothesis. Use `$sakurai-core-loop` for strategy, `$sakurai-level-design` for routes and encounters, `$sakurai-difficulty` for difficulty and tutorials, `$sakurai-game-feel` for controls and feedback, `$sakurai-player-clarity` for visuals and interaction cues, and `$sakurai-market-positioning` for marketing promises and demos.
 
-课程依据。 [085 · 自然教学](https://www.youtube.com/watch?v=Xz53DEwuAcU&t=84s) · [199 · 无剧透初见](https://www.youtube.com/watch?v=GJJT8Yoxu_U&t=104s) · [248 · 观察试玩反应](https://www.youtube.com/watch?v=aACUZ769djE&t=44s) · [256 · 校准熟练度](https://www.youtube.com/watch?v=2T86JqRAKjc&t=75s)
+Course sources. [085 · Making Tutorials Feel Natural](https://www.youtube.com/watch?v=Xz53DEwuAcU&t=84s) · [199 · A World Without Footprints](https://www.youtube.com/watch?v=GJJT8Yoxu_U&t=104s) · [248 · Elementary School Play Testers](https://www.youtube.com/watch?v=aACUZ769djE&t=44s) · [256 · Give Yourself a Handicap When Balancing Your Game](https://www.youtube.com/watch?v=2T86JqRAKjc&t=75s)

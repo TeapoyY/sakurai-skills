@@ -1,17 +1,17 @@
 ---
 name: sakurai-plan-feature
-description: 由人发起游戏功能策划。把选定的玩法写成程序、美术和测试可执行的规格，并排出第一个可交付版本。
+description: Plan a game feature on request. Turn the chosen gameplay into an actionable specification for engineering, art, and QA, with a scope for the first deliverable.
 ---
 
-# 策划游戏功能
+# Plan a Game Feature
 
-读取现有设计和可玩版本里与此功能有关的内容。先写目标玩家在什么情境会做什么、预期看到什么变化，并用一段玩法走查从触发到结束。项目已有术语时沿用。遇到会改变范围或规则的未决选择时，给出推荐方案及其玩家代价，便于用户决定。
+Review the relevant design material and playable build. Describe the situation the target player is in, what they do, and what they should see change. Walk through one gameplay sequence from trigger to finish. Use the project's vocabulary. For unresolved decisions that change scope or rules, recommend an option and explain the trade-off for the player so the user can decide.
 
-1. 用 `$sakurai-mechanic-spec` 定义可用条件、输入、结算、退出以及相关参数。跨关卡时用 `$sakurai-level-design` 定出具体场景和布局。
-2. 有新交互或动作时，写清玩家在决定前需要知道什么、何时生效、怎样得知结果。把生效条件交给程序，把预告和结果分给合适的表现。用同一个关键场景让程序、美术和测试对齐。存在可读性或反馈难点时，调用 `$sakurai-player-clarity` 或 `$sakurai-game-feel`。
-3. 用 `$sakurai-production` 划出最小可玩交付，标出关键依赖和可延后项。说明程序、美术及测试分别拿什么材料开工。
-4. 用实际入口、起始状态、输入次序、规则结果和玩家可见结果写验收。至少覆盖最常见的成功路径，以及一个与当前规则相关的失败、取消或重试路径。交叉状态会改变结算时，指定两种顺序的预期。把暂定参数写清单位、要改善的玩家行为和需要保住的规则。
+1. Use `$sakurai-mechanic-spec` to define availability, input, outcome, exit conditions, and relevant parameters. If the feature spans levels, use `$sakurai-level-design` to specify concrete scenarios and layouts.
+2. For a new interaction or move, specify what players need to know before deciding, when the action takes effect, and how they learn the result. Give engineering the activation rules and assign the cues and outcomes to the appropriate feedback channels. Use one key scene to align engineering, art, and QA. Use `$sakurai-player-clarity` or `$sakurai-game-feel` when readability or feedback is hard to get right.
+3. Use `$sakurai-production` to scope the smallest playable deliverable. Name critical dependencies, work that can wait, and what engineering, art, and QA each need to start.
+4. Specify the acceptance checks with the actual entry point, starting state, input order, game outcome, and player-visible result. Cover the most common successful path and at least one relevant failure, cancellation, or retry. If the order of overlapping states affects the outcome, specify the expected result in both orders. Give temporary parameters a unit, the player behavior to improve, and the rules that must still hold.
 
-交付功能规格、首版范围、依赖和验收场景。项目已有规格模板时直接沿用。
+Deliver the feature specification, first-release scope, dependencies, and acceptance scenarios. Use the project's existing specification template when available.
 
-课程依据：[038 · 写游戏提案](https://www.youtube.com/watch?v=2Iiu1k16Ukc&t=33s)、[068 · 标出可调参数](https://www.youtube.com/watch?v=v6ozfbqNa54&t=154s)、[258 · 导演要做减法](https://www.youtube.com/watch?v=MS2Tf3nXhZE&t=32s)。
+Course sources. [038 · Writing Game Proposals](https://www.youtube.com/watch?v=2Iiu1k16Ukc&t=33s) · [068 · Put Parameters in Brackets](https://www.youtube.com/watch?v=v6ozfbqNa54&t=154s) · [258 · A Director’s Job is to Trim](https://www.youtube.com/watch?v=MS2Tf3nXhZE&t=32s)

@@ -1,14 +1,14 @@
 ---
 name: sakurai-player-clarity
-description: 检查游戏画面、HUD、菜单、交互反馈和可访问性，找出玩家难辨认的目标、状态、危险或控制。适合根据截图、录像或可玩版本做可读性评审。
+description: Review game visuals, HUDs, menus, interaction feedback, and accessibility for goals, states, hazards, or controls that players struggle to read. Use with screenshots, recordings, or playable builds.
 ---
 
-# 检查玩家能读到什么
+# Review What Players Can Read
 
-选一个会改变玩家下一步动作的事件，写出他必须知道什么和最晚何时知道。把信息分到三段。预告交代危险、受影响对象和可行动时机。结算交代实际发生的事及对象。结果显示持续的状态与可用动作。对齐实际判定，避免提前显示成功或把已结算的提示留成假预告。
+Choose an event that changes what players do next. State what they need to know and the latest moment they can learn it. A warning communicates the hazard, who or what it affects, and when players can act. Feedback when the rule resolves confirms what happened and to whom. The resulting state shows what persists and which actions are still available. Match the feedback to the actual game rules so success appears only after confirmation and warnings expire when the event resolves.
 
-按信息的用途分配通道。场景适合定位目标、危险区域和接触点。HUD 适合持续状态或容易被遮挡的信息。声音可在视线移开时提醒。只有单通道在常见条件会失效、漏读会影响行动时，才补另一条稳定线索。用形状、明度、位置或文字支撑关键颜色区分。菜单同样按玩家目标验证焦点、确认结果、返回和状态变化。
+Choose channels according to the information they carry. Show targets, hazards, and points of contact in the game world. Use the HUD for persistent states or information that can be obscured. Sound can alert players who are looking elsewhere. Add a second reliable cue when one channel can fail in common conditions and missing it changes a player's action. Back up important color cues with shape, lightness, position, or text. For menus, check focus, confirmation, the path back, and state changes against the player's goal.
 
-固定目标设备、镜头和规则，在普通场景及最忙的正常场景复现。按怀疑点只移除或改动一层，如关装饰特效、切灰度或静音，再对照。正常游玩时记录玩家能否在截止前对正确对象作出反应，事后追问他看懂了什么。色觉模拟用于筛查，实际显示和目标玩家用于验收。若判断正确且及时却操作失败，转查手感或难度。交付出问题的阶段、场景证据、最小改法和复验标准。只有截图或录像时注明能确认的范围。
+Use the same target device, camera, and rules in both a typical scene and the busiest scene that occurs in normal play. Change or remove one suspected layer at a time, such as decorative effects, color, or sound, and compare. During ordinary play, record whether players react to the right target before the deadline. Ask afterward what they understood. Use color vision simulation for screening and the actual display and target players for validation. If players read the cue correctly in time and still fail to act, investigate game feel or difficulty. Report the point of failure, evidence from the scene, the smallest change, and retest criteria. If you only have screenshots or recordings, state what the material confirms.
 
-课程依据：[055 · 现代便利功能](https://www.youtube.com/watch?v=j2BX4yw8Z4Y)、[131 · 命中标记](https://www.youtube.com/watch?v=B-P4ysHSjCg)、[214 · 少些颜色的世界](https://www.youtube.com/watch?v=obnjR8KJ9nk&t=104s)、[254 · HUD](https://www.youtube.com/watch?v=a_HB81ujHHE)。
+Source episodes. [055 · Modern Quality of Life Features](https://www.youtube.com/watch?v=j2BX4yw8Z4Y) · [131 · Hit Marks](https://www.youtube.com/watch?v=B-P4ysHSjCg) · [214 · A World with Less Color](https://www.youtube.com/watch?v=obnjR8KJ9nk&t=104s) · [254 · HUDs](https://www.youtube.com/watch?v=a_HB81ujHHE)

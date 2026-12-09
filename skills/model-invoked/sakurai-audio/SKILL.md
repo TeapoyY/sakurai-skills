@@ -1,14 +1,14 @@
 ---
 name: sakurai-audio
-description: 评审游戏音频提示、音乐、环境声、混音和关键音效。适合定位信息被遮盖、重复叠加刺耳或音画反馈不匹配的问题。
+description: Review game audio cues, music, ambience, mixing, and key sound effects. Use to diagnose masked cues, harsh layers of repeated sounds, or mismatches between audio and visual feedback.
 ---
 
-# 评审游戏音频
+# Review Game Audio
 
-声音叠加会互相掩蔽，设备与环境还可能削弱特定频段。按当前任务给事件排序，用预告声争取反应时间，用结算声区分命中、格挡或落空，用结果声标记值得玩家改变行动的状态变化。只给声音能稳定传达的那段信息留空间。脚步在潜行里可以是最高优先级。若玩法支持静音，关键行动还需有可辨认的视觉或操作反馈。
+Overlapping sounds can mask each other. Playback devices and environments can also make certain frequencies harder to hear. Prioritize sounds according to the current gameplay task. Use warning cues to give players time to react, resolution cues to distinguish a hit, block, or miss, and outcome cues to signal state changes that should change the player's next action. Give each sound space to communicate what players can reliably hear. Footsteps may take priority in a stealth game. If muted play is supported, give players clear visual or interaction feedback for critical actions.
 
-录下单发、重复和最忙的正常场景。单发可辨、叠放丢失时，逐层静音定位遮盖源。重复声堆积时先试并发规则。背景盖住提示时先试短时压低背景或错开频段。小扬声器丢失低频提示时，补在该设备仍能分辨的起音或音色。每轮只改一个变量。给音频协作者复现片段、误听的事件、期望反应和要改的声音属性。
+Record the sound in isolation, with repeated triggers, and in the busiest scene that occurs in normal play. If players can hear the isolated cue but lose it in the mix, mute layers one at a time to find what masks it. If repeated sounds pile up, start by testing voice limits or another concurrency rule. If background audio masks the cue, test briefly ducking the background or separating the frequency ranges. If small speakers lose a low-frequency cue, add a transient or timbre that still reads on that hardware. Change one variable per pass. Give the audio collaborator a clip to reproduce the issue, the event players misread, the desired reaction, and the sound property to change.
 
-保持同一场景、设备和播放设置做前后对照，覆盖常用设备和最不利的目标播放条件。必要时先遮画面查声音本身是否可辨，再带画面做反应任务。对照实际事件记录识别正确、漏听、误认和是否赶在行动截止前。交付复现片段、证据支持的遮盖原因、最小调整和结果。只有素材或录音时注明验证范围。
+Compare before and after with the same scene, device, and playback settings. Cover common devices and the least favorable target listening conditions. If needed, check whether the cue is recognizable without visuals, then test reactions with visuals in place. Compare player responses against the actual events. Record correct identifications, missed cues, misidentifications, and whether players react in time. Deliver the reproduction clip, evidence of what caused the masking, the smallest adjustment, and the result. If only assets or recordings are available, state the limits of the test.
 
-课程依据：[032 · 平衡音效](https://www.youtube.com/watch?v=qKjD5qbLUeI)、[054 · 在不同环境试听](https://www.youtube.com/watch?v=WUy4lTUhj80)、[185 · 给音效反馈](https://www.youtube.com/watch?v=B9CokyQ2Tes)、[204 · 平衡环境声](https://www.youtube.com/watch?v=jAgi6Uk1CU0)。
+Source episodes. [032 · Strike a Balance with Sound Effects](https://www.youtube.com/watch?v=qKjD5qbLUeI) · [054 · Listen in Various Environments](https://www.youtube.com/watch?v=WUy4lTUhj80) · [185 · Giving Feedback for Sound Effects](https://www.youtube.com/watch?v=B9CokyQ2Tes) · [204 · Balancing Ambient Sounds](https://www.youtube.com/watch?v=jAgi6Uk1CU0)

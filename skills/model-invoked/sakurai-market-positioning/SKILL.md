@@ -1,14 +1,14 @@
 ---
 name: sakurai-market-positioning
-description: 检查游戏的目标玩家、卖点、预告片、商店页或 Demo 是否准确传达实际体验。适合有明确发布物或展示决策的任务。
+description: Review whether a game's positioning, target audience, trailer, store page, or demo accurately represents the experience. Use for a specific release asset or a decision about how to present the game.
 ---
 
-# 把真实玩法说清楚
+# Communicate the Actual Play Experience
 
-玩家试玩前只能从素材推断体验。先写目标玩家想做什么、会在游戏里做什么、能得到什么。让每项承诺对应现有版本中可重复的操作和结果。陌生玩法尽早展示真实操作。剧情和演出可以留白，玩家能据此形成符合实际的玩法预期即可。缺少证据时列出要补拍或补做的具体行为。
+Before trying the game, players infer the experience from the materials they see. State what the target audience wants to do, what they will do in the game, and what they get out of it. Tie each promise to an action and result you can reproduce in the current build. Show real player actions early when the gameplay is unfamiliar. Story and spectacle can leave room for discovery while still setting accurate expectations about play. When evidence is missing, list the specific actions that need to be captured or implemented.
 
-在同一批未接触项目的目标玩家中，跟踪从看完素材开始，谁能复述操作和乐趣、谁成功启动、谁做出首个核心动作、谁选择继续。试玩后再问体验是否符合预期。根据证据选一处断点处理。没看懂就试更直接的展示，无法启动就复现交付问题，能玩却不想继续就回看实际体验。改一处，用条件相近的新一批玩家复验。触达与购买用真实渠道数据判断。
+Recruit a group of target players who are new to the project. After they see the materials, track who can describe the controls and appeal, who launches the game, who performs the first core action, and who chooses to continue. Ask after the session whether play met their expectations. Pick one point where progress broke down and address it based on the evidence. Show the gameplay more directly if players misunderstand it. Reproduce the delivery problem if they cannot launch the game. Review the actual play experience if they can play but choose to stop. Change one thing and retest with a comparable new group. Use actual channel data to assess reach and purchases.
 
-决定做 Demo 时，挑最短的代表性场景，让玩家做出核心动作并看到后果。开场无法代表后期乐趣时，可用准备好的中段切片。公开下载包单独验收目标设备的干净安装、首次完成和包内剧透，估算引导、维护、测试及发行窗口成本。交付承诺、对应证据、发现的断点或待验证假设、最小改动和复验任务。
+If you decide to make a demo, choose the shortest representative section that lets players perform a core action and see its consequence. Use a prepared midgame slice if the opening cannot represent the later appeal. For a public download, separately verify a clean install on the target device, a first completion, and whether the package contains spoilers. Estimate the work involved in onboarding, maintenance, testing, and meeting the release window. Deliver the promise, its supporting evidence, the point of failure or testable hypothesis, the smallest proposed change, and the retest task.
 
-课程依据：[080 · 开发与营销](https://www.youtube.com/watch?v=iwOgFiJNCoU)、[101 · 准确传达游戏](https://www.youtube.com/watch?v=tb6GJUvJGpM)、[122 · 游戏 Demo](https://www.youtube.com/watch?v=PfNtg0tSGDY)、[186 · 展示真实玩法](https://www.youtube.com/watch?v=-4oPgNbnJCI)、[226 · 定位与市场调查](https://www.youtube.com/watch?v=Y0sf-emY5oE)。
+Source episodes. [080 · Marketing is Multiplicative](https://www.youtube.com/watch?v=iwOgFiJNCoU) · [101 · Paint an Accurate Picture of Your Game](https://www.youtube.com/watch?v=tb6GJUvJGpM) · [122 · Game Demos](https://www.youtube.com/watch?v=PfNtg0tSGDY) · [186 · Show the Actual Game!](https://www.youtube.com/watch?v=-4oPgNbnJCI) · [226 · Targeting and Market Research](https://www.youtube.com/watch?v=Y0sf-emY5oE)

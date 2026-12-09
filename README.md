@@ -1,48 +1,50 @@
-# 游戏开发技能组
+# Sakurai Game Development Skills
 
-从樱井政博《游戏制作谈》的逐集分析提炼出的游戏开发技能组。判断方法、适用条件和验收步骤直接写进各自的 `SKILL.md`。把游戏构思做成可玩假设，把策划规则交给程序实现，再用版本评审和试玩验证。可从手头任务直接进入，也可在同一个功能上串起来用。 [樱井政博官方频道](https://www.youtube.com/@sora_sakurai_en)
+**English** · [简体中文](README.zh-CN.md)
 
-## 人主动调用
+A Codex skill pack distilled from Masahiro Sakurai's *Creating Games* series. Use it to turn a game idea into a playable hypothesis, specify and build features, review a build, or design a playtest. The relevant decisions, trade-offs, and checks live in each `SKILL.md`. [Official YouTube series](https://www.youtube.com/@sora_sakurai_en)
 
-在 Codex 输入 `$技能名` 发起完整工作流。工作流可按需组合 Agent 技能。调用分工参考了 Matt Pocock 的技能组。 [Matt Pocock Skills](https://github.com/mattpocock/skills#reference)
+## User-invoked workflows
 
-| 技能 | 交付 |
+In Codex, type `$skill-name` to start a workflow. It can draw on the specialist skills below. The split between user-invoked workflows and agent-invoked skills is inspired by Matt Pocock's skill library. [Matt Pocock Skills](https://github.com/mattpocock/skills#reference)
+
+| Skill | What it delivers |
 | --- | --- |
-| [sakurai-concept](skills/user-invoked/sakurai-concept/SKILL.md) | **构思**。玩法方向、核心选择、可比较的原型和优先建议 |
-| [sakurai-plan-feature](skills/user-invoked/sakurai-plan-feature/SKILL.md) | **策划**。功能规则、可调参数、最小交付范围和验收场景 |
-| [sakurai-build-feature](skills/user-invoked/sakurai-build-feature/SKILL.md) | **开发**。实际实现、可玩入口、参数和验证结果 |
-| [sakurai-review-build](skills/user-invoked/sakurai-review-build/SKILL.md) | **评审**。有证据的版本问题、修复优先级和复验条件 |
-| [sakurai-plan-playtest](skills/user-invoked/sakurai-plan-playtest/SKILL.md) | **试玩**。测试条件、玩家行为记录和版本取舍标准 |
+| [sakurai-concept](skills/user-invoked/sakurai-concept/SKILL.md) | Comparable gameplay concepts, prototype hypotheses, and a recommendation |
+| [sakurai-plan-feature](skills/user-invoked/sakurai-plan-feature/SKILL.md) | Feature rules, tunable parameters, a playable first scope, and acceptance scenarios |
+| [sakurai-build-feature](skills/user-invoked/sakurai-build-feature/SKILL.md) | A playable implementation, its entry point, and verification results |
+| [sakurai-review-build](skills/user-invoked/sakurai-review-build/SKILL.md) | Evidence-backed findings, fix priorities, and steps to verify the changes |
+| [sakurai-plan-playtest](skills/user-invoked/sakurai-plan-playtest/SKILL.md) | Test conditions, player behaviors to record, and criteria for choosing what to change |
 
-## Agent 可自动调用
+## Agent-invoked specialist skills
 
-| 方向 | 技能 | 负责 |
-| --- | --- | --- |
-| 玩法设计 | [sakurai-core-loop](skills/model-invoked/sakurai-core-loop/SKILL.md) | 核心循环、风险回报、策略选择 |
-| 系统策划 | [sakurai-mechanic-spec](skills/model-invoked/sakurai-mechanic-spec/SKILL.md) | 行为规则、结算优先级、参数和验收 |
-| 关卡设计 | [sakurai-level-design](skills/model-invoked/sakurai-level-design/SKILL.md) | 路线布局、遭遇、节奏和重试点 |
-| 教学与平衡 | [sakurai-difficulty](skills/model-invoked/sakurai-difficulty/SKILL.md) | 教学、难度曲线与失败成本 |
-| 游戏程序 | [sakurai-implementation](skills/model-invoked/sakurai-implementation/SKILL.md) | 接入实际场景、做通可玩流程、查回归 |
-| 运行与调试 | [sakurai-runtime](skills/model-invoked/sakurai-runtime/SKILL.md) | 帧时间、输入延迟、调参与复现 |
-| 动作与反馈 | [sakurai-game-feel](skills/model-invoked/sakurai-game-feel/SKILL.md) | 输入响应、动画、命中停顿和特效 |
-| 美术与界面 | [sakurai-player-clarity](skills/model-invoked/sakurai-player-clarity/SKILL.md) | 画面层级、菜单、HUD 和可读性 |
-| 音频 | [sakurai-audio](skills/model-invoked/sakurai-audio/SKILL.md) | 音效、提示、环境声和混音 |
-| 制作管理 | [sakurai-production](skills/model-invoked/sakurai-production/SKILL.md) | 范围取舍、交接、风险和导演反馈 |
-| 营销与发行 | [sakurai-market-positioning](skills/model-invoked/sakurai-market-positioning/SKILL.md) | 受众、卖点、预告片、商店页和 Demo |
+| Skill | Use it for |
+| --- | --- |
+| [sakurai-core-loop](skills/model-invoked/sakurai-core-loop/SKILL.md) | Core loops, risk and reward, and strategic choices |
+| [sakurai-mechanic-spec](skills/model-invoked/sakurai-mechanic-spec/SKILL.md) | Rules, event order, parameters, and acceptance cases |
+| [sakurai-level-design](skills/model-invoked/sakurai-level-design/SKILL.md) | Routes, encounters, pacing, and checkpoints |
+| [sakurai-difficulty](skills/model-invoked/sakurai-difficulty/SKILL.md) | Onboarding, challenge, retry costs, and competitive balance |
+| [sakurai-implementation](skills/model-invoked/sakurai-implementation/SKILL.md) | Implementing a complete player path and checking regressions |
+| [sakurai-runtime](skills/model-invoked/sakurai-runtime/SKILL.md) | Frame timing, input latency, tuning, and reproducible diagnosis |
+| [sakurai-game-feel](skills/model-invoked/sakurai-game-feel/SKILL.md) | Input response, animation, hit stop, and effects |
+| [sakurai-player-clarity](skills/model-invoked/sakurai-player-clarity/SKILL.md) | Visual hierarchy, menus, HUD, and readable feedback |
+| [sakurai-audio](skills/model-invoked/sakurai-audio/SKILL.md) | Sound cues, ambience, and mixing |
+| [sakurai-production](skills/model-invoked/sakurai-production/SKILL.md) | Scope, dependencies, handoffs, and decisions |
+| [sakurai-market-positioning](skills/model-invoked/sakurai-market-positioning/SKILL.md) | Audience, trailers, store pages, and playable demos |
 
-## 示例 · 双人搬运原型
+## Example workflow
 
 ```text
-$sakurai-concept 构思一个双人同屏搬运游戏。只有一间房和两个手柄，比较三种合作机制。
-$sakurai-plan-feature 把双人平衡搬箱做成一关规格。写清双人抓取、掉落、回到起点和结算。
-$sakurai-build-feature 在当前项目接入关卡入口，让两人能抬箱过窄桥、掉落并重开。
-$sakurai-review-build 检查一人松手与另一人抓取同时发生时，箱子如何结算，重开后是否残留抓取状态。
-$sakurai-plan-playtest 验证玩家失败是因为配合时机没对上，还是看不懂箱子已经倾斜。
+$sakurai-concept Compare three mechanics for a two-player local co-op game about carrying a crate. Use one room and two controllers.
+$sakurai-plan-feature Specify a level with a narrow bridge, shared grips, drops, respawns, and a clear.
+$sakurai-build-feature Add the level to this project so two people can carry the crate across, drop it, and retry.
+$sakurai-review-build Check what happens when one player releases while the other grabs in the same simulation step. Check grip state after a restart.
+$sakurai-plan-playtest Find out whether players miss the crate's tilt or see it and react too late.
 ```
 
-## 在 Codex 项目中加载
+## Install in a Codex project
 
-在目标项目根目录运行下面的命令。把 `sakurai_bundle` 换成本技能组所在目录。两个技能目录已包含运行工作流所需的方法。开启新的 Codex 会话后，用 `$` 搜索技能名。 [Codex 技能加载规则](https://learn.chatgpt.com/docs/build-skills)
+Clone or download this repository. From the target project's root, point `sakurai_bundle` to the downloaded directory and run the commands below. Start a new Codex session and type `$sakurai-concept` or another workflow name. [Codex skills documentation](https://learn.chatgpt.com/docs/build-skills)
 
 ```sh
 sakurai_bundle='/absolute/path/to/sakurai-skills'
@@ -50,8 +52,8 @@ mkdir -p .agents/skills
 cp -R "$sakurai_bundle/skills/user-invoked" "$sakurai_bundle/skills/model-invoked" .agents/skills/
 ```
 
-如已加载旧版，更新时从项目技能目录移除原有的 `sakurai-study` 和 `sakurai-design-brief`，再复制新版。
+English is the default. The [Chinese edition](README.zh-CN.md) has its own install instructions. Install one language edition per project.
 
-## 课程依据
+## Course sources
 
-资料目录收录 260 集详解和 1 支导览，记录原片案例、方法依据、适用边界和开发验证。课程链接用于追溯技能的设计依据。 [逐集详解](docs/course-notes/index.md) · [第一性原理](docs/course-notes/first-principles.md) · [课程范围与取材](docs/course-notes/index.md#课程范围与取材)
+The [design principles](docs/design-principles.md) summarize the reasoning behind the skills. The [Chinese course notes](docs/course-notes/index.md) cover 260 episodes and one introduction, with analysis, development checks, and video timestamps.

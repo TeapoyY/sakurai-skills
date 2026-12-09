@@ -1,23 +1,23 @@
 ---
 name: sakurai-difficulty
-description: 调整游戏的新手教学、挑战难度、失败成本与对战平衡。用于诊断玩家没看懂、做不到、不愿再试，或特定对局缺乏反制。
+description: Tune tutorials, challenge difficulty, the cost of failure, and competitive balance. Use when players misunderstand a task, cannot perform it, give up after failing, or lack counterplay in specific matchups.
 ---
 
-# 调整教学与难度
+# Tune Tutorials and Difficulty
 
-## 教学与难度
+## Tutorials and Challenge
 
-先写该挑战要考什么，观察目标玩家首次失败前看到的信息、尝试的动作和失败后的行为。用具体关卡或规则判断卡在哪一步。
+Define what the challenge is meant to test. Observe what target players see before their first failure, what they attempt, and what they do afterward. Identify the step where they get stuck in a particular level or rule.
 
-- 看不懂目标时，先缩小教学场景。让玩家在安全处用一次规则，在后一处自然复用，观察能否自行迁移。
-- 看得懂但做不到时，先改一个与考核目标无关的负担，例如多余输入或过严的容错。确需调低目标本身时，单独试一个动作窗口或强度变化，记录错误在哪一步减少。
-- 能做但不愿再试时，先问清玩家知不知道刚才哪里失败、下次能改什么，再实测恢复控制及回到卡点的时间。按证据只改失败反馈、等待或重跑成本中的一项。
-- 用对应水平的目标玩家校准。开发者自测可加操作限制作为估计，单列结果。提供提示、辅助选项或分级时，保留原挑战供有需要的玩家选择。
+- If players misunderstand the goal, start with a smaller teaching scenario. Let them use the rule safely once, then give them a natural chance to use it again elsewhere. Observe whether they apply it on their own.
+- If players understand the goal but cannot execute, first change one demand outside the skill being tested, such as redundant inputs or narrow input tolerance. If the challenge itself needs easing, change one timing window or intensity setting and record where errors decrease.
+- If players can execute but choose to stop trying, ask whether they know what went wrong and what they could change on the next attempt. Measure the time to regain control and reach the point of failure again. Based on what you find, change one of failure feedback, wait time, or the cost of retracing the route.
+- Calibrate with target players at the relevant skill level. Developers can impose an input constraint as a rough proxy. Record those results separately. If you offer hints, assists, or difficulty tiers, keep the original challenge available to players who want it.
 
-## 对战平衡
+## Competitive Balance
 
-按玩法模式、玩家水平和相关对局查找优势出现的条件及样本数。写下要保留的招牌优势、对手能看到的线索和实际可行的反制。优先试一个前摇、后摇、范围或资源代价，让对手在特定局势有机会。若目标模式下仍无可辨认、可执行的反制，考虑直接降低强度。复验时观察对手是否能识别并用出反制、角色能否继续打出招牌打法，再看对应分组的结果。
+Group results by mode, skill level, and relevant matchup. Identify when the advantage appears and report the sample size. State which signature strength should remain, which cues opponents can read, and what counterplay they can realistically execute. First try adjusting one startup window, recovery window, range, or resource cost to give opponents an opening in specific situations. If players in the target mode still have no counter they can recognize and use, consider reducing the strength directly. On the retest, check whether opponents recognize and execute the counter and whether the character can still use their signature playstyle. Then review results for the relevant groups.
 
-交付具体失败点或失衡对局、原因假设、一项调整和保留条件。用相同条件复验。教学复验不临场提示，按首次尝试、反复卡点、重试时长和辅助模式记录。对战按原分组复验，样本不足时保留假设。
+Deliver the specific failure point or imbalanced matchup, the suspected cause, one adjustment, and the condition for keeping it. Retest under the same conditions. In tutorial tests, let players act without prompting. Record first attempts, recurring sticking points, retry times, and assist mode. Use the same groups for competitive retests. If the sample is too small, keep the cause as a hypothesis.
 
-**课程出处**　[085 · 自然的教学](https://www.youtube.com/watch?v=Xz53DEwuAcU&t=139s)、[117 · 快速重试](https://www.youtube.com/watch?v=oSi0wEJHLuA&t=86s)、[220 · 持续试玩](https://www.youtube.com/watch?v=TayNJ4603Hc&t=136s)、[247 · 放大强项与弱项](https://www.youtube.com/watch?v=fc-hOvTBTCc&t=113s)、[256 · 给自己加限制再调难度](https://www.youtube.com/watch?v=2T86JqRAKjc&t=75s)。
+Source episodes. [085 · Making Tutorials Feel Natural](https://www.youtube.com/watch?v=Xz53DEwuAcU&t=139s) · [117 · Make Retries Quick](https://www.youtube.com/watch?v=oSi0wEJHLuA&t=86s) · [220 · Play Testing Keeps Going](https://www.youtube.com/watch?v=TayNJ4603Hc&t=136s) · [247 · Amplify Both Strengths and Weaknesses](https://www.youtube.com/watch?v=fc-hOvTBTCc&t=113s) · [256 · Give Yourself a Handicap When Balancing Your Game](https://www.youtube.com/watch?v=2T86JqRAKjc&t=75s)

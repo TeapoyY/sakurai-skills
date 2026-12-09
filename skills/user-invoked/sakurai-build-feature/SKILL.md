@@ -1,16 +1,16 @@
 ---
 name: sakurai-build-feature
-description: 由人发起游戏功能开发。把选定玩法或功能接进当前游戏的真实入口，实现完整可玩流程并交付验证证据。
+description: Implement a game feature on request. Connect the chosen mechanic or feature to the existing game's normal entry point, complete a playable flow, and document the verification results.
 ---
 
-# 开发游戏功能
+# Build a Game Feature
 
-从现有仓库或授权原型确认引擎、场景入口、构建和测试方法。从玩家行为和验收条件倒推最小实现。已有规格可直接开工。规则缺口会改变玩家体验时，用 `$sakurai-mechanic-spec` 补齐所需部分，先处理影响实现的选择。
+Identify the engine, scene entry point, build process, and test procedure in the existing repository or authorized prototype. Work backward from the player's action and the acceptance criteria to the smallest implementation. Start from an existing specification when available. If a gap in the rules would change the player experience, use `$sakurai-mechanic-spec` to fill that gap and resolve decisions that affect implementation first.
 
-1. 调用 `$sakurai-implementation` 复用项目已有输入、状态、场景和数据机制。先贯通「触发、执行、结算、继续玩」的真实路径。
-2. 用最小可玩场景确认规则成立。任务涉及动作、难度、画面或声音时，按需用 `$sakurai-game-feel`、`$sakurai-difficulty`、`$sakurai-player-clarity` 或 `$sakurai-audio` 检查具体变化。把频繁迭代的参数接入已有调参入口。
-3. 用仓库现有的验证方式跑通过路径和一个相关边界。存在重开、取消或重复进入时，复走触发原状态的步骤，再检查下一次动作。多个事件可能接管同一状态时，调换先后顺序，必要时压到同一帧。出现输入延迟、帧时间异常或难以复现时，用 `$sakurai-runtime` 定位。
+1. Use `$sakurai-implementation` to reuse the project's input, state, scenes, and data. Connect the actual player path from trigger to execution, outcome, and continued play.
+2. Confirm that the rules hold in the smallest playable scene. For changes to movement or combat, difficulty, visuals, or sound, use `$sakurai-game-feel`, `$sakurai-difficulty`, `$sakurai-player-clarity`, or `$sakurai-audio` as appropriate. Expose frequently adjusted values through the project's existing tuning controls.
+3. Use the repository's existing verification procedures to cover a successful path and a relevant boundary case. If the feature can be restarted, canceled, or entered again, repeat the steps that set up the original state and check what happens on the next action. When several events can take control of the same state, vary their order and test them in the same frame when relevant. For input delay, abnormal frame times, or inconsistent reproduction, use `$sakurai-runtime` to isolate the cause.
 
-交付实际改动、可玩入口、可调项和验证结果。逐条验收写版本、环境、输入、预期与实测。跨设备或服务的功能，分别核对实际输入、接收、处理、结算和反馈，标明已测和待测的步骤。按实际覆盖记录规则测试、目标构建、实机操作或玩家试玩的结果，待测项写明还需什么条件。
+Deliver the implementation, playable entry point, tunable values, and verification results. For each acceptance check, record the version, environment, input, expected result, and observed result. For features that span devices or services, check actual input, receipt, processing, outcome, and feedback. Record the stages verified and those still pending. Report the actual coverage of rule tests, target builds, on-device operation, or player playtests. State what each pending check still needs.
 
-课程依据：[046 · 让游戏容易调参](https://www.youtube.com/watch?v=nGaajB8m5Q0&t=32s)、[195 · 调试模式](https://www.youtube.com/watch?v=AdBcCQtuATc&t=96s)、[208 · 缺陷测试流程](https://www.youtube.com/watch?v=mQJEWMmZutA&t=54s)。
+Course sources. [046 · Making Your Game Easy to Tune](https://www.youtube.com/watch?v=nGaajB8m5Q0&t=32s) · [195 · Debug Mode](https://www.youtube.com/watch?v=AdBcCQtuATc&t=96s) · [208 · Bug Testing Systems](https://www.youtube.com/watch?v=mQJEWMmZutA&t=54s)

@@ -1,17 +1,17 @@
 ---
 name: sakurai-level-design
-description: 设计或迭代可玩的关卡段落、空间遭遇与路线。用于排布地形、敌人、障碍、目标、视线、引导、节奏、检查点和重置位置。
+description: Design or iterate playable level sections, spatial encounters, and routes. Use for terrain, enemies, obstacles, goals, sightlines, guidance, pacing, checkpoints, and respawn positions.
 ---
 
-# 设计关卡空间与遭遇
+# Design Level Layouts and Encounters
 
-从一段能独立走通的游戏空间开始，定下入口状态、出口和玩家在这里要作的一次关键判断。已有地图或构建时，按实际角色能力、视野和移动尺度核对距离、转弯与可达性。
+Start with a self-contained section that players can traverse from start to finish. Specify the entry state, the exit, and one key decision players should make along the way. If a map or build exists, check distances, turns, and reachable areas against the character's actual abilities, field of view, and movement speed.
 
-1. 画平面草图或用现有工具搭白盒。标出入口、目标、主要路线、岔路、落差和危险。在分叉前布置可见地标或地形提示。用正常游玩镜头逐个走过路口，记录玩家作决定时实际能看到的东西。
-2. 给每场遭遇指定一个空间判断，例如转角后读威胁、高低差上的路线取舍或争夺遮挡。标出起始位置、脱离路线和关键时刻。对有时限的动作，用正常镜头和角色能力实测从提示首次可辨到后果结算有多久，以及玩家辨认、决定、操作和抵达分别发生在何时。若实际没有足够反应时间，按卡住的环节先改视线、提前提示、缩短路线或延后触发。把可站立地形与装饰在关键镜头里分开辨认。
-3. 安排练习和压力变化。新规则先留一个可安全尝试的位置，再在行进中复用。把压力峰值、释放点和下一次可操作时机放进路线，检查奔跑、停下观察和绕路是否都能接回目标。
-4. 从失败或中断处重走。量失败到重新能操作、再到回到卡点的时间。检查重试前能否知道哪里做错、回来时是否有起手空间，以及敌人、门、道具和机关状态是否恢复正确。优先去掉空等和无新判断的回跑。若重跑承担练习、路线变化或整局风险，试玩确认它仍带来这些体验。若只有草图，用路线推演标出待实测处。
+1. Sketch a top-down layout or build a whitebox with the project's tools. Mark entrances, objectives, main routes, forks, drops, and hazards. Place visible landmarks or terrain cues before each fork. Walk through every junction with the gameplay camera and record what players can actually see when they need to decide.
+2. Give each encounter one spatial decision. This could involve reading a threat around a corner, choosing a route across different elevations, or competing for cover. Mark starting positions, escape routes, and key timings. For timed actions, use the normal camera and character abilities to measure how long players have from the first readable cue until the consequence takes effect. Note when they notice the cue, decide, act, and reach their destination. If the action takes too long, address the stage that causes the delay by improving the sightline, showing the cue sooner, shortening the route, or delaying the trigger. Make walkable surfaces and scenery distinguishable from key camera angles.
+3. Plan practice and changes in pressure. Let players try a new rule safely, then use it again along the route. Place the peak of pressure, the moment of relief, and the next opportunity to act along the route. Check that running ahead, stopping to look, and taking a detour can each lead back toward the goal.
+4. Replay from a failure or interruption. Measure the time from failure to regaining control, then to reaching the point of failure. Check whether players can tell what went wrong before retrying, whether they have room to act when they return, and whether enemies, doors, items, and devices reset correctly. Remove idle waits and repeated travel that adds no decision first. If repeated travel supports practice, route variation, or run-level stakes, playtest whether it still serves that purpose. If all you have is a sketch, trace the route and mark what needs a playable test.
 
-交付标注过的路线图或白盒、遭遇与重置规则，以及首走、偏离路线和失败重来各一条用例。写清每条用例应看到的提示、应该能完成的动作和实际结果。路线可读而玩家仍过不去时，联用 `$sakurai-difficulty` 检查挑战要求。路线和地标的位置合适但画面上辨认不出时，联用 `$sakurai-player-clarity`。
+Deliver an annotated route map or whitebox, the encounter and reset rules, and one test each for a first pass, a detour, and a retry after failure. Record the expected cue, the action players should be able to complete, and the observed result. If the route is clear and players still get stuck, use `$sakurai-difficulty` to review the demands of the challenge. If the route and landmarks are well placed but players cannot distinguish them on screen, use `$sakurai-player-clarity`.
 
-**课程出处**　[030 · 突出可碰撞物体](https://www.youtube.com/watch?v=FfPN4ZGgBpo&t=25s)、[085 · 自然的教学](https://www.youtube.com/watch?v=Xz53DEwuAcU&t=20s)、[117 · 快速重试](https://www.youtube.com/watch?v=oSi0wEJHLuA&t=86s)、[119 · 地图也是游戏画面](https://www.youtube.com/watch?v=-Fhj07C1ou0&t=13s)、[128 · 玩家为什么愿意重开](https://www.youtube.com/watch?v=atHnu2fKtZA&t=176s)。
+Source episodes. [030 · Emphasize Objects with Collision](https://www.youtube.com/watch?v=FfPN4ZGgBpo&t=25s) · [085 · Making Tutorials Feel Natural](https://www.youtube.com/watch?v=Xz53DEwuAcU&t=20s) · [117 · Make Retries Quick](https://www.youtube.com/watch?v=oSi0wEJHLuA&t=86s) · [119 · Maps Are Game Screens, Too](https://www.youtube.com/watch?v=-Fhj07C1ou0&t=13s) · [128 · Is Your Game Appealing Enough to Start Over?](https://www.youtube.com/watch?v=atHnu2fKtZA&t=176s)

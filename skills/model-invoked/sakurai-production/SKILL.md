@@ -1,14 +1,14 @@
 ---
 name: sakurai-production
-description: 处理游戏制作中的范围取舍、提案沟通、跨职能交接、进度风险或导演反馈。适合将模糊需求变成团队可验证的决定。
+description: Resolve game production tradeoffs in scope, proposals, cross-discipline handoffs, schedules, and creative feedback. Use to turn an ambiguous request into a decision the team can verify.
 ---
 
-# 做游戏制作取舍
+# Make Game Production Tradeoffs
 
-把最近里程碑写成一条能走通的玩家路径，指出要验证的关键行为。从路径需要的可玩版本往回找交付物、依赖和评审人。优先处理卡住整条路径的依赖。等待也消耗排期，估算晚一天决定会使哪项工作停住或返工。用当前设计、代码、版本或任务板区分尚未确认、已有风险和已经无法交付。
+Describe the next milestone as a playable path and identify the key player behavior to verify. Work backward from the playable build to the deliverables, dependencies, and reviewers. Address the dependencies that block the entire path first. Estimate which work would stop or need redoing if a decision slipped by one day. Use current designs, code, builds, or the task board to distinguish unknowns, known risks, and work that can no longer ship on time.
 
-对有争议的功能比较缩小、延期和删减分别释放哪些依赖，以及玩家会失去什么。若它是唯一能验证关键行为的场景，缩小场景并保住那项行为。区分执行负责人和拍板人，按实际权限明确由谁决定体验底线、资源和交付期。可逆的决定给出暂行方案和重审条件。回退代价高时指出哪项缺失证据足以改变决定，明确补证负责人和最晚拍板时间。
+For disputed features, compare which dependencies each option frees up and what players lose if you narrow, postpone, or cut it. If a feature is the only place to test the key behavior, narrow the scene while preserving that behavior. Identify who does the work and who can make the call on the experience you must preserve, resources, and schedule. For reversible decisions, give a provisional choice and a condition for revisiting it. When reversal is expensive, identify what missing evidence could change the decision, who will obtain it, and the latest time to decide.
 
-交付建议、依据、执行和拍板责任、触发缩减的条件及下一检查点。沿同一玩家路径对照缩减前后的版本，确认目标行为仍能发生。尚无可玩版本时，写明待跑的验收任务。给实现者看一处具体问题和目标效果，留出选择技术路径的空间。
+Deliver the recommendation, evidence, owners for execution and decision, conditions for reducing scope, and next checkpoint. Run the same player path before and after the cut to verify the target behavior is still playable. If no build exists yet, specify the acceptance task to run. Show the implementer one concrete problem and the intended result so they can choose how to achieve it.
 
-课程依据：[043 · 团队怎样共享信息](https://www.youtube.com/watch?v=40ryMOr36fw)、[177 · 减少评审等待](https://www.youtube.com/watch?v=j1qLM0yfOuY)、[191 · 及时决定](https://www.youtube.com/watch?v=NaWuNgpYDi4)、[234 · 导演和制作人](https://www.youtube.com/watch?v=isEMP5_Eems)、[258 · 导演要做减法](https://www.youtube.com/watch?v=MS2Tf3nXhZE&t=71s)。
+Course sources include [043 · Sharing Info Within a Team](https://www.youtube.com/watch?v=40ryMOr36fw), [177 · Finish Everything Within the Day](https://www.youtube.com/watch?v=j1qLM0yfOuY), [191 · Don't Put Decisions Off](https://www.youtube.com/watch?v=NaWuNgpYDi4), [234 · Directors and Producers](https://www.youtube.com/watch?v=isEMP5_Eems), and [258 · A Director's Job is to Trim](https://www.youtube.com/watch?v=MS2Tf3nXhZE&t=71s).

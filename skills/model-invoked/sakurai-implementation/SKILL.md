@@ -1,16 +1,16 @@
 ---
 name: sakurai-implementation
-description: 在游戏项目中实现或调整可玩的玩法功能，把玩家输入、规则状态、反馈与继续游玩接入实际场景并运行验收。适合用户要求做出机制、修改玩法或交付可玩原型。
+description: Implement or adjust a playable game feature through the actual game flow. Connect player input, state changes, feedback, and continued play, then run acceptance checks for the mechanic or prototype.
 ---
 
-# 实现可玩的游戏功能
+# Implement a Playable Game Feature
 
-在现有项目的引擎和实际运行入口中工作。沿入口追到目标场景、输入绑定、状态持有者和反馈组件，打开改动前的相关路径，记录要保持的行为。用户已授权独立原型时，沿用指定引擎和目标输入，保留能直接启动的入口。遇到现有卡顿、输入延迟或重复复现失败时，调用 `$sakurai-runtime` 固定条件并定位。
+Work in the project's engine and from its actual entry point. Trace that path to the target scene, input bindings, state owner, and feedback components. Run the existing path and record the behavior to preserve. If the user requested a standalone prototype, use the specified engine and target input and provide a direct launch path. For existing stutter, input lag, or a failure that is hard to reproduce, use `$sakurai-runtime` to control conditions and investigate.
 
-先接通最短的完整玩家路径。让玩家从实际入口进入，做出输入，看到结算和反馈，再继续游玩或重试。用现有输入、状态和资源组织方式接入，由实际持有规则状态的一方结算，画面和声音从结算结果更新。涉及失败、取消或连按时，沿相同入口核对一次结算及下一次合法输入。对跨场景或有延迟回调的功能，用实际退出与重进检查旧事件、订阅和反馈的清理，按现有会话或存档规则保留数据。
+Connect the shortest complete player path first. The player should enter through the actual entry point, provide input, see the rules resolve and receive feedback, then continue or retry. Use the project's input, state, and asset conventions. Let the state owner apply the rules, with visuals and sound reflecting the outcome. For failure, cancellation, or repeated presses, use the same entry point to check how often the action resolves and when the next valid input works. For features that span scenes or involve deferred callbacks, exit and re-enter through the normal flow to check that stale events, subscriptions, and feedback clear. Preserve data according to the existing session or save rules.
 
-把反复试调的值放在项目惯用的配置处，注明规则阶段、单位、默认值和依赖项。改一个值走正常玩家路径，核对结果按预期变化，再恢复默认值确认可复测。手动准备已经妨碍反复试验时，调用 `$sakurai-runtime` 改善现有调试入口。
+Put frequently tuned values where the project normally configures them. Record the rule phase, unit, default, and dependencies. Change one value, follow the normal player path, and check that the outcome changes as expected. Restore the default and verify that the baseline is reproducible. If manual setup gets in the way of repeated trials, use `$sakurai-runtime` to improve the existing debug entry point.
 
-从玩家入口跑完功能和受影响的原有路径。按结论记录所依据的验证方式。规则检查记录触发顺序和实际结算。可玩构建验收记录版本、入口、玩家操作和可见结果。涉及真实设备输入时，记录设备、输入是否进入游戏、是否被接受，以及玩家能否发出下一次命令。逐项标明通过与待验条件。
+Run the feature and affected existing paths from the player entry point. Record the evidence for each conclusion. In rule checks, record trigger order and the actual outcome. For playable builds, record the version, entry point, player action, and visible result. With real input devices, record the device, whether input reached the game, whether the rule accepted it, and whether the player can issue the next command. Mark what passed and what still needs testing.
 
-相关课程包括 [046 · 让游戏容易调参](https://www.youtube.com/watch?v=nGaajB8m5Q0&t=32s)、[068 · 在规格中标明参数](https://www.youtube.com/watch?v=v6ozfbqNa54&t=154s)和 [195 · 调试模式](https://www.youtube.com/watch?v=AdBcCQtuATc&t=96s)。
+Course sources include [046 · Making Your Game Easy to Tune](https://www.youtube.com/watch?v=nGaajB8m5Q0&t=32s), [068 · Put Parameters in Brackets](https://www.youtube.com/watch?v=v6ozfbqNa54&t=154s), and [195 · Debug Mode](https://www.youtube.com/watch?v=AdBcCQtuATc&t=96s).

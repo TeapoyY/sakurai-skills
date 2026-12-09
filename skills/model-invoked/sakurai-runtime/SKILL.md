@@ -1,16 +1,16 @@
 ---
 name: sakurai-runtime
-description: 在游戏开发中处理帧率、帧时间、输入延迟、调参工具或复现场景。适合有人报告卡顿或延迟，或团队很难稳定调试和验证玩法。
+description: Investigate frame rate, frame times, input latency, tuning tools, or reproduction conditions in a game. Use for stutter, delayed feedback, or gameplay that is difficult to debug or verify reliably.
 ---
 
-# 验证游戏运行与调试条件
+# Verify Runtime Behavior and Debugging Conditions
 
-先固定设备、画质、输入方式、版本和场景，录一条能稳定触发问题的路径。画面顿挫时看相邻帧的耗时和尖峰，比较平稳与拥挤时的同一动作。反馈来得慢时，沿「设备输入、游戏接收、规则结算、首个可感知反馈」标记时间点，再定位等待。按问题检查显示或音频输出。引擎日志只能证明已测到的区间，需要确认端到端延迟时，从实际设备动作量到屏幕或扬声器首次反馈。
+Fix the device, graphics settings, input method, version, and scene. Record a path that reliably reproduces the issue. For stutter, inspect consecutive frame times and spikes. Compare the same action under light and busy conditions. For slow feedback, mark device input, input receipt in the game, rule resolution, and the first perceptible response. Find where the time goes, including display or audio output when relevant. Engine logs cover the intervals they instrument. To measure end-to-end latency, time a real device input through the first visible or audible response.
 
-若复现或调参太慢，先计时「准备场景、改值、生效、观察结果」，优化反复使用且最耗时的环节。任务包含实现时，沿用现有调试入口，按需增加可编辑参数、状态展示或场景跳转。记录值的单位、默认值和生效阶段，用相同输入复测一次改值和恢复。怀疑参数没生效时，逐段核对配置读入、规则取值和画面结果。
+When reproducing an issue or tuning a value takes too long, time the steps from preparing the scene through changing the value, applying it, and observing the result. Improve the slowest step that repeats. When implementation is in scope, extend existing debug entry points with editable parameters, state displays, or scene jumps as needed. Record units, defaults, and when values take effect. Replay the same input with the change and after restoring the value. If a change appears to have no effect, trace config loading, the value the rule reads, and the on-screen outcome.
 
-用调试入口直达目标状态时，先与正常游玩到达的状态比对同一输入和结算。问题若依赖连按、重进或换场的历史，保留完整正常路径复验。新增调试命令后，按项目约定验证可用的构建配置和权限。
+If a debug shortcut jumps straight to the target state, compare how that state and the state reached through normal play resolve the same input. When the issue depends on repeated input, re-entry, or scene changes, keep the full normal path in the test. After adding a debug command, verify build availability and permissions against the project's conventions.
 
-交付版本、复现路径、每次测量的起止点、改动前后结果和仍待测的条件。说明帧率目标和实测各是多少，注明测量适用的设备和场景。
+Deliver the version, reproduction path, start and end points for each measurement, before-and-after results, and remaining test conditions. Report the frame-rate target and actual result, with the device and scene they apply to.
 
-相关课程包括 [005 · 帧率](https://www.youtube.com/watch?v=Rjdmi7628GM)、[008 · 降低延迟](https://www.youtube.com/watch?v=gjoKKyskco4)、[046 · 让游戏容易调参](https://www.youtube.com/watch?v=nGaajB8m5Q0)和 [195 · 调试模式](https://www.youtube.com/watch?v=AdBcCQtuATc)。
+Course sources include [005 · Frame Rates](https://www.youtube.com/watch?v=Rjdmi7628GM), [008 · Down with Lag!](https://www.youtube.com/watch?v=gjoKKyskco4), [046 · Making Your Game Easy to Tune](https://www.youtube.com/watch?v=nGaajB8m5Q0), and [195 · Debug Mode](https://www.youtube.com/watch?v=AdBcCQtuATc).

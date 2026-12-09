@@ -1,14 +1,14 @@
 ---
 name: sakurai-core-loop
-description: 设计或诊断游戏的核心玩法、玩家决策、风险与回报、重复游玩的变化。适合找出决策为何无聊、找出支配策略或验证一个玩法点子。
+description: Design or diagnose core gameplay loops, player decisions, risk and reward, and variation across repeated play. Use when choices feel flat, one strategy dominates, or a gameplay idea needs a test.
 ---
 
-# 设计核心玩法
+# Design the Core Gameplay Loop
 
-选一段真实场景，写下玩家为什么愿意再做一次。沿一轮记录玩家看见什么、能做什么、做完发生什么。探索、表达、剧情、陪伴或操控主导时，可以暂时拿掉惩罚，观察玩家还会主动重复哪件事，再决定是否加入风险。
+Choose a concrete gameplay scenario and state what would make players want to do it again. Trace one loop through what players see, what they can do, and what happens as a result. When the main appeal is exploration, expression, story, companionship, or the feel of the controls, try removing the penalty temporarily. Observe what players still choose to repeat before adding risk.
 
-需要权衡时，挑两个预期该换打法的常见局面，逐个对照行动前可见的线索、可用动作、实际代价和收益。代价可以是暴露位置、时间、资源、信息，或此刻失去另一个动作。若同一招在两种局面都占优，先改一个能让取舍随局势变化的条件。若两种局面已经需要不同打法而玩家仍不换，先查有没有看懂线索、能不能做出替代动作。意外捷径可以保留，但要核对它是否有成立条件、是否留下其他打法，以及会不会损害多人体验或持久经济。
+When trade-offs matter, pick two common situations where you expect players to switch strategies. Compare the cues available before acting, the available actions, and the actual costs and rewards in each situation. Costs can include revealing a position, spending time or resources, giving away information, or losing the chance to take another action. If the same move wins in both situations, change one condition so the trade-off depends on the situation. If different moves already make sense but players stick to one, check whether they recognize the cues and can perform the alternative. An unintended shortcut may be worth keeping. Check when it works, whether other approaches remain viable, and whether it harms multiplayer play or a persistent economy.
 
-把压力、释放与推进落到事件。玩家应能感到自己的行动解除了什么阻碍。若奖励承诺改变打法，写出它会改变下一轮哪个动作或判断。用只改一个变量的原型复验，提前写下什么结果会推翻假设。交付具体场景、原规则和改动、玩家实际选择与下一轮行为，以及保留、调整或撤回的判断。没有可玩版本时，把预测留作待验证项。
+Identify the events that create pressure, release it, and move play forward. Players should feel what obstacle their action removed. If a reward promises to change how they play, state which action or decision should change in the next loop. Retest with a prototype that changes one variable and decide in advance what would disprove the hypothesis. Report the scenario, the original rule and proposed change, what players chose and did next, and whether to keep, adjust, or revert the change. If a playable build is unavailable, record predictions for later testing.
 
-**课程出处**　[006 · 风险与回报](https://www.youtube.com/watch?v=FXqEykD5Ub4&t=233s)、[009 · 压力与释放](https://www.youtube.com/watch?v=TYh5SJb5gWk&t=81s)、[026 · 风险之外的乐趣](https://www.youtube.com/watch?v=Dq7X8-lB0is&t=26s)、[048 · 在规则内钻空子](https://www.youtube.com/watch?v=MVsVTgJKuzU&t=93s)、[193 · 动作里的风险与收益](https://www.youtube.com/watch?v=EzwCc2_8OzU&t=90s)。
+Source episodes. [006 · Risk and Reward](https://www.youtube.com/watch?v=FXqEykD5Ub4&t=233s) · [009 · Squeeze and Release](https://www.youtube.com/watch?v=TYh5SJb5gWk&t=81s) · [026 · Fun Beyond Game Essence](https://www.youtube.com/watch?v=Dq7X8-lB0is&t=26s) · [048 · Let Players Cheat the System](https://www.youtube.com/watch?v=MVsVTgJKuzU&t=93s) · [193 · Game Essence in Action Games](https://www.youtube.com/watch?v=EzwCc2_8OzU&t=90s)

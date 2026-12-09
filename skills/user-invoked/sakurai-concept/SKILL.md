@@ -1,25 +1,25 @@
 ---
 name: sakurai-concept
-description: 为游戏立项、原型探索或玩法改版构思不同的可玩方向，比较核心动作和玩家选择，选出第一个值得做的原型。
+description: Generate distinct playable directions for a new game, prototype, or gameplay redesign. Compare core actions and player choices to pick the first prototype worth building.
 ---
 
-# 构思玩法
+# Explore Gameplay Concepts
 
-从用户给的题材、体验目标或现有原型出发。先读已有规则和制作约束，提取目标玩家、平台及输入、单局目标和本轮制作预算。对影响不大的缺项，写明假设后继续。
+Start with the user's theme, intended experience, or current prototype. Review existing rules and production constraints. Identify the target players, platforms and inputs, the goal of each round or run, and the budget for this iteration. State low-impact assumptions and continue.
 
-用一句话确定本轮要解决的体验问题。比如「玩家怎样在看得见危险的情况下主动选择一条路线？」拆解参考时，找出玩家动作、结果和目标感受之间最可能起作用的一条因果关系。想象去掉这条规则，玩家还会不会做同一个动作。保留能解释行为的关系，用项目自己的触发、空间或回报重建。构思卡住时，分别换一个可变条件寻找解法，再按平台、预算等硬约束筛选。 [237 · 想不出点子时](https://www.youtube.com/watch?v=kh0DhZGfaIY&t=34s) · [057 · 拆解、分析与重建](https://www.youtube.com/watch?v=7VD0K1Sr5u0&t=65s)
+Define the experience question in one sentence. For example, ask how players can deliberately choose a route while seeing the danger ahead. When studying a reference, identify the most likely causal link between the player's action, its outcome, and the intended feeling. Consider whether players would still take the same action if the rule disappeared. Preserve the relationship that explains the behavior and rebuild it with the project's own triggers, spaces, or rewards. When ideas stall, vary one condition at a time to find alternatives, then filter them by hard constraints such as platform or budget. [237 · When Ideas Won't Come](https://www.youtube.com/watch?v=kh0DhZGfaIY&t=34s) · [057 · Deconstruct, Analyze, and Rebuild](https://www.youtube.com/watch?v=7VD0K1Sr5u0&t=65s)
 
-## 产出可比较的方向
+## Develop Comparable Directions
 
-默认交付三个能在当前约束内落地的方向。可行方向更少时按实际交付。每个方向应改变玩家反复做的动作或判断，写到能用纸笔走完第一轮。用相同的字段表达：
+Default to three directions that fit the current constraints. Deliver fewer when fewer are viable. Each direction should change an action or decision the player makes repeatedly. Describe it in enough detail to walk through the first round on paper. Use the same fields for each direction.
 
-- **体验与循环**。写清玩家此刻看到什么、做什么、获得什么反馈，以及下一轮有什么变化。
-- **乐趣来源**。策略玩法给出两种会改变最佳做法的局面，写清玩家靠什么信号作选择。操控、创作或探索主导时，写清什么反馈值得反复操作、做出不同结果或继续发现。要判断失败惩罚是否有贡献，用同一原型比较有无惩罚时的自发行为。 [006 · 风险与回报](https://www.youtube.com/watch?v=FXqEykD5Ub4&t=111s) · [026 · 博弈之外的乐趣](https://www.youtube.com/watch?v=Dq7X8-lB0is&t=26s)
-- **最小原型**。写清起始状态、可用动作、结算规则、最少所需内容和一项主要制作风险。选能让预期决策真实发生的纸面或灰盒方案。
-- **验证信号**。写一个能观察的行为和一个淘汰条件。让方向共用相近的制作投入、试玩时长和目标玩家，便于比较。
+- **Experience and loop.** Describe what players see and do, what feedback they receive, and what changes in the next round.
+- **Source of fun.** For strategic play, give two situations that change the best move and specify the cues that inform the choice. When the appeal comes from control, creation, or exploration, identify the feedback that encourages players to repeat actions, create different outcomes, or keep discovering. To assess the contribution of a failure penalty, compare what players do unprompted in the same prototype with and without that penalty. [006 · Risk and Reward](https://www.youtube.com/watch?v=FXqEykD5Ub4&t=111s) · [026 · Fun Beyond Game Essence](https://www.youtube.com/watch?v=Dq7X8-lB0is&t=26s)
+- **Minimum viable prototype.** Specify the starting state, available actions, rules that resolve those actions, minimum content, and one major production risk. Pick a paper or graybox prototype in which the intended decision can actually occur.
+- **Evidence to collect.** Name one observable behavior and one condition for discarding the direction. Use comparable production effort, playtime, and target players across directions.
 
-## 选出下一步
+## Choose What to Prototype First
 
-按体验承诺、目标玩家是否能进入、实现成本和验证价值比较方向。明确推荐先做哪一个、为什么，以及看到什么结果时改选另一方案。无试玩证据时把选择标为原型优先级。请求包含实现时，按商定范围制作并如实记录验证结果。
+Compare the intended experience, how readily the target audience can get started, implementation cost, and what each prototype would teach. Recommend which one to make first, why, and what result would lead you to switch. Treat choices made before playtesting as prototype priorities. If the request includes implementation, build within the agreed scope and report the verification results.
 
-核心选择或重复循环需要推敲时调用 `$sakurai-core-loop`。同一机制遇到不同位置、节奏或关卡情境时调用 `$sakurai-level-design`。实现成本和团队依赖左右取舍时调用 `$sakurai-production`。
+Use `$sakurai-core-loop` to work through a central choice or recurring loop. Use `$sakurai-level-design` when a mechanic plays out across different spaces, rhythms, or level situations. Use `$sakurai-production` when implementation cost or team dependencies drive the decision.

@@ -1,17 +1,17 @@
 ---
 name: sakurai-mechanic-spec
-description: 把已经选定的游戏机制写成可实现、可验收的规则。适用于定义状态、触发条件、判定窗口、取消、并发冲突和边界行为，或为现有机制补齐缺失的规则。
+description: Specify implementable, testable rules for a chosen game mechanic. Use for states, triggers, timing windows, cancellation, competing events, and edge cases, or to fill gaps in an existing mechanic.
 ---
 
-# 制订玩法机制规格
+# Specify a Game Mechanic
 
-先走一次玩家会遇到的典型情境，写清机制何时可用、玩家能预期什么、怎样知道结果。如果已有实现，从当前规则、参数或构建核对现状。记录用户要求改动的行为，以及依赖原行为的其他玩法。
+Walk through a representative player scenario. Define when the mechanic is available, what the player can expect, and how they can tell what happened. If it already exists, check the current rules, configuration, or playable build. Record what the user wants to change and what other gameplay depends on the current behavior.
 
-1. 用「当前状态、触发、允许条件、下一状态、可感知结果」写普通路径。对有时序的机制，在同一条时间线上标出输入确认、预备、判定起止、恢复控制与取消窗口。注明规则由谁更新、使用哪套时钟、何时起算、临界帧是否包含。预备时长取决于玩家要做的决定。出招者是否需要即时确认、对手是否需要读招，应各有可见证据。
-2. 从有代价或会改变结算的冲突出发定规则。两个事件进入同一次结算时，决定要先合并状态再判定，还是按优先级应用。写清哪些事件生效、延后或丢弃，以及资源是否扣除。允许重复输入或动作切换时，分别定指令、动作和冷却的存续。发生中断、换场或重开时，指出哪些延迟事件失效。比如闪避后进入待命，动作已切换，是否保留冷却由冷却规则决定。
-3. 让反馈落在可信的时空范围内。扩大命中容差前，先确认从画面看属于该打中的掠过情形。写明参数对应的规则阶段、配置项、单位、默认值及数值依赖。只有反复调节的量才需要调参入口。
-4. 每个验收案例记录起始状态、触发次序、结算和可见结果。有时间窗口时，测临界前、临界和临界后。修改冲突规则时，交换事件到达次序并检查同刻结果。涉及跨局状态时，重开后触发一次，检查上一轮事件是否还会改动新一轮。依据风险选择案例。
+1. Describe the normal case using the current state, trigger, conditions for acceptance, next state, and perceptible outcome. For timed mechanics, put input acknowledgment, startup, active window, return of control, and cancel window on one timeline. Specify what owns the state, which clock runs the rule, when timing starts, and whether boundary frames count. Set startup time according to the decision the player has to make. Specify how the initiator gets immediate confirmation and how opponents can read the move when either matters.
+2. Start with conflicts that cost resources or change the outcome. When two events enter the same resolution step, specify whether to combine state changes before evaluating the result or apply them in priority order. Say which events take effect, wait, or get dropped, and whether they spend resources. For repeated inputs or action changes, define the lifetimes of the command, action, and cooldown separately. On interruption, scene changes, or restart, specify which pending events expire. For example, switching from dodge to standby changes the action. The cooldown rule determines whether the timer continues.
+3. Keep the outcome consistent with what players see and hear in time and space. Before widening hit tolerance, check whether the near miss looks like it should connect. For each parameter, record the rule phase, config key, unit, default, and other values it depends on. Expose controls for values that will be tuned repeatedly.
+4. For each acceptance case, record the starting state, trigger order, resolved outcome, and visible result. For time windows, check before, at, and after the boundary. When changing conflict rules, reverse the order of arrival and check simultaneous events. For state that crosses round boundaries, trigger the mechanic again after restart and check whether old events can affect the new round. Choose cases according to risk.
 
-交付规则、冲突优先级、关键参数和验收案例。区分已确认的规则与暂定值。任务包含实现时，把规则接入正常游戏入口，再按验收案例复验。
+Deliver the rules, conflict priorities, key parameters, and acceptance cases. Label provisional values and confirmed rules. When implementation is in scope, integrate the rules into the normal player path and run the acceptance cases.
 
-课程出处。 [036 · 拆解攻击动画](https://www.youtube.com/watch?v=LewXWM7HDd8&t=14s) · [068 · 在规格中标明参数](https://www.youtube.com/watch?v=v6ozfbqNa54&t=154s) · [102 · 边缘行为](https://www.youtube.com/watch?v=rcuihq0j7VM&t=36s) · [225 · 攻击判定与动作](https://www.youtube.com/watch?v=rwwF_4blK-o&t=63s)
+Course sources include [036 · Breaking Down Attack Animations](https://www.youtube.com/watch?v=LewXWM7HDd8&t=14s), [068 · Put Parameters in Brackets](https://www.youtube.com/watch?v=v6ozfbqNa54&t=154s), [102 · Behavior at Ledges](https://www.youtube.com/watch?v=rcuihq0j7VM&t=36s), and [225 · Always Keep Attack Collision in Mind](https://www.youtube.com/watch?v=rwwF_4blK-o&t=63s).

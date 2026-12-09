@@ -1,22 +1,22 @@
 ---
 name: sakurai-review-build
-description: 由用户发起游戏版本、关卡、演示或玩法录像评审。找出对玩家影响最大的体验问题，并给出修复后的复验方法。
+description: Review a game build, level, demo, or gameplay recording on request. Identify the issues with the greatest impact on players and specify how to verify fixes.
 ---
 
-# 评审可玩版本
+# Review a Playable Build
 
-先核对版本、目标玩家和评审范围。能运行时走一遍关键路径，记录环境、操作和能稳定复现的场景。以录像评审时引用时间点，以文档评审时引用具体规则。体验结论按实际证据标注。
+Confirm the version, target audience, and review scope. If you can run the game, play through a critical path and record the environment, actions, and reliably reproducible scenario. Cite timestamps for a recording or specific rules for a document. Tie conclusions about the player experience to the available evidence.
 
-从玩家想完成的一个动作出发，确定最早偏离预期的环节。按现象选择相关 Agent 技能。
+Start with something the player is trying to do and locate the earliest point at which the experience diverges from expectations. Choose a specialist skill based on what you observe.
 
-- 玩家的决策重复乏味或奖励无意义，用 `$sakurai-core-loop`。
-- 关卡路线、遭遇布局或节奏造成问题，用 `$sakurai-level-design`。
-- 玩家学不会、卡在关卡或失败后放弃，用 `$sakurai-difficulty`。
-- 连按改变冷却、切换指令留下旧状态、重开后旧事件生效，用 `$sakurai-mechanic-spec` 核对规则、先后顺序和清理条件。
-- 输入、动作和命中体感不对，用 `$sakurai-game-feel`。怀疑性能或输入链路时，加用 `$sakurai-runtime`。
-- 场景、菜单、HUD、状态或攻击提示难读，用 `$sakurai-player-clarity`。主要问题是声音层次或提示覆盖时，用 `$sakurai-audio`。
-- 要检查 Demo 能否传达玩法卖点，用 `$sakurai-market-positioning`。
+- For repetitive choices or meaningless rewards, use `$sakurai-core-loop`.
+- For problems with routes, encounter layout, or pacing, use `$sakurai-level-design`.
+- When players struggle to learn, get stuck, or give up after failure, use `$sakurai-difficulty`.
+- When repeated input changes a cooldown, switching commands leaves stale state, or old events take effect after a restart, use `$sakurai-mechanic-spec` to check the rules, event order, and cleanup conditions.
+- When inputs, movement, or hits feel off, use `$sakurai-game-feel`. If performance or the input pipeline may be involved, also use `$sakurai-runtime`.
+- When the scene, menus, HUD, status, or attack cues are hard to read, use `$sakurai-player-clarity`. If the main issue is audio layering or masked cues, use `$sakurai-audio`.
+- To check whether a demo communicates the game's selling point, use `$sakurai-market-positioning`.
 
-按阻断程度、涉及范围和复现条件排优先级。每条写玩家目标、观察、可见后果、最小修复和复验条件。复验用修复版从原入口重走同一初态及输入，必要时加一个能揭示原因的对照。说明证据来自规则测试、录像、实机操作还是玩家试玩，并限定结论。跨设备或服务的行为写清最后验证到的一步。因果尚待确认时，给一项可区分解释的测试。用户要求评审时，交付报告即可。
+Prioritize by how much an issue blocks play, how widely it occurs, and the conditions needed to reproduce it. For each finding, record the player's goal, what you observed, the visible consequence, the smallest fix, and how to verify it. In the fixed build, use the original entry point, starting state, and input sequence. Add a comparison when it can isolate the cause. State whether your evidence comes from rule tests, recordings, on-device operation, or player playtests, and scope each conclusion accordingly. For behavior that spans devices or services, state the last step verified. If the cause remains uncertain, propose a test that distinguishes the plausible explanations. When the user asks for a review, deliver the report.
 
-课程依据：[021 · 用玩家的视角看取舍](https://www.youtube.com/watch?v=Ik3deWOVCHI&t=89s)、[208 · 缺陷测试流程](https://www.youtube.com/watch?v=mQJEWMmZutA&t=54s)。
+Course sources. [021 · Try Telling That to the Player](https://www.youtube.com/watch?v=Ik3deWOVCHI&t=89s) · [208 · Bug Testing Systems](https://www.youtube.com/watch?v=mQJEWMmZutA&t=54s)

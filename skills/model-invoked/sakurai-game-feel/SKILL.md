@@ -1,19 +1,19 @@
 ---
 name: sakurai-game-feel
-description: 调整游戏操作手感、移动、跳跃、攻击动画、命中停顿和视听反馈。适合已经能运行或可逐帧查看的具体动作。
+description: Tune controls, movement, jumps, attack animation, hit stop, and audiovisual feedback. Use on a specific action in a playable build or frame-by-frame recording.
 ---
 
-# 调整动作与反馈
+# Tune Actions and Feedback
 
-挑一个能反复触发的动作，先写清玩家要做的决定和当前失误。标出输入确认、动作各阶段、首次有效判定、画面与声音反馈、可继续操作的时刻。画面与结算冲突时，先逐帧定位哪一段超出了玩家能预期的时空范围。怀疑系统性延迟时，用 `$sakurai-runtime` 单测输入链路。
+Pick a repeatable action. State the decision the player is trying to make and the problem they encounter. Mark input acknowledgment, the phases of the action, the first valid hit or other outcome, audiovisual feedback, and return of control. If presentation and resolution diverge, go frame by frame to find where the outcome falls outside the timing or space the player would expect. Use `$sakurai-runtime` to isolate the input path if you suspect systemic latency.
 
-一次只试一个改动，按失误选择变量。
+Change one variable at a time. Choose it based on the observed mistake.
 
-- 跳跃总在危险到来前来不及离地，先试起跳速度。玩家看到了落点但来不及修正，再试空中控制或下降时长。跳跃需要提前选路线时，用能保住决策代价的空中控制幅度。固定障碍与输入序列，比离地时刻、最高点、落点和躲避结果。
-- 命中的瞬间难以辨认时，用短暂停顿制造接触前后的运动反差。打击方向或谁受击不清楚时，先试受击者的姿态或局部抖动。抖动从接触点衰减，站地角色保住脚与地面的关系。轻重难分时，先拉开能感到的差异，检查频繁攻击或同时命中是否吞没下一次反馈。让模型偏移留在表现层，攻击盒和受击盒维持原规则。停顿若确实属于玩法规则，再明确它会怎样影响判定、取消或输入缓存，并按新规则复验。
+- If a jump consistently fails to clear a hazard before it arrives, test takeoff speed first. If the player can see the landing spot but cannot adjust in time, test air control or descent duration. If the jump tests route planning, limit air control so the initial choice still has consequences. Fix the obstacle and input sequence, then compare takeoff timing, apex, landing position, and whether the player clears the hazard.
+- If the moment of impact is hard to read, use a short hit stop to create a contrast in movement before and after contact. If the target or direction is unclear, try a hit pose or local shake on the struck character. Let the shake decay after contact and keep grounded feet aligned with the floor. If light and heavy hits feel alike, make them perceptibly distinct, then see whether rapid attacks or simultaneous hits obscure the next cue. Keep visual offsets in the presentation layer and preserve hitbox and hurtbox behavior. If hit stop affects the gameplay rules by design, specify what it changes about hit detection, cancels, or input buffering, then retest those rules.
 
-保留基线录屏，固定输入、目标与镜头，原速比较玩家能否读出动作，逐帧核对结算和恢复。命中调整至少对照轻击、重击和落空。项目允许高频连击、多人同中或远近镜时，再测对应场景。纯表现改动须核对实际伤害、判定位置、有效窗口和下一次合法输入与基线一致。
+Save a baseline recording. Fix the input, target, and camera. Compare at normal speed to check whether players can read the action, then check resolution and recovery frame by frame. For hit feedback, compare light hits, heavy hits, and misses. Where relevant, also test rapid combos, simultaneous hits, and near and distant camera views. For presentation-only changes, confirm that damage, hitbox positions, active windows, and the timing of the next valid input match the baseline.
 
-交付动作、当前时间线、改动变量、对照方式和验收结果。已有录像时引用时间点。没有实际可玩版本时，把效果写成待验证假设。
+Deliver the action, current timeline, variable changed, comparison method, and acceptance result. Cite timestamps for existing footage. If no playable build is available, state the effect as a hypothesis to test.
 
-相关课程包括 [037 · 跳跃物理](https://www.youtube.com/watch?v=noKsDZ-UPq8&t=91s)、[047 · 八种命中停顿](https://www.youtube.com/watch?v=tycbMSjDDLg)、[036 · 拆解攻击动画](https://www.youtube.com/watch?v=LewXWM7HDd8)和 [225 · 攻击判定与动作](https://www.youtube.com/watch?v=rwwF_4blK-o)。
+Course sources include [037 · Jump Physics](https://www.youtube.com/watch?v=noKsDZ-UPq8&t=91s), [047 · Eight Hit Stop Techniques](https://www.youtube.com/watch?v=tycbMSjDDLg), [036 · Breaking Down Attack Animations](https://www.youtube.com/watch?v=LewXWM7HDd8), and [225 · Always Keep Attack Collision in Mind](https://www.youtube.com/watch?v=rwwF_4blK-o).
